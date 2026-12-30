@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6e7eb">
+  <meta name="description" content="Ruang Kecil — tempat menyimpan hal-hal kecil.">
+  <title>Ruang Kecil</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="notepad" aria-label="Notepad Ruang Kecil">
+      <div class="paper-stack" aria-hidden="true"></div>
+      <div class="binder" aria-hidden="true">
+        <span class="ring"><i></i></span>
+        <span class="ring"><i></i></span>
+        <span class="ring"><i></i></span>
+      </div>
+
+      <div class="paper" id="paper">
+        <header class="paper-header">
+          <span class="tiny-label">A LITTLE PLACE FOR YOUR THOUGHTS</span>
+          <span class="page-count" id="pageCount">01 / 05</span>
+        </header>
+
+        <div class="paper-content" id="paperContent">
+          <section class="screen active" data-screen="home">
+            <div class="ornament top-ornament" aria-hidden="true">✿　⌁　✿</div>
+            <p class="eyebrow">welcome to</p>
+            <h1>Ruang Kecil</h1>
+            <p class="tagline">Tempat menyimpan hal-hal kecil ♡</p>
+            <div class="menu-list">
+              <button class="menu-button" data-go="notes"><span>✎</span> My Notes <b>›</b></button>
+              <button class="menu-button" data-go="passwords"><span>♡</span> My Passwords <b>›</b></button>
+              <button class="menu-button" data-go="categories"><span>▤</span> Categories <b>›</b></button>
+              <button class="menu-button" data-go="export"><span>↓</span> Import / Export TXT <b>›</b></button>
+            </div>
+            <p class="little-footer">take your time, dear ♡</p>
+          </section>
+
+          <section class="screen" data-screen="notes">
+            <div class="screen-heading"><button class="text-button" data-go="home">← Home</button><span>MY NOTES</span></div>
+            <h2>My Notes</h2>
+            <p class="helper">Semua hal kecil yang ingin kamu simpan.</p>
+            <div class="placeholder-card">
+              <span class="card-icon">✎</span>
+              <strong>Catatanmu akan tinggal di sini.</strong>
+              <p>Di tahap berikutnya, kamu bisa membuat, mengedit, mencari, dan menyimpan catatan.</p>
+            </div>
+            <button class="primary-button" data-demo="notes">＋ New Note <span>segera hadir</span></button>
+          </section>
+
+          <section class="screen" data-screen="passwords">
+            <div class="screen-heading"><button class="text-button" data-go="home">← Home</button><span>PRIVATE SPACE</span></div>
+            <h2>My Passwords</h2>
+            <p class="helper">Ruang pribadi untuk akun-akunmu.</p>
+            <div class="privacy-note"><span>♡</span><div><strong>Your little secret garden</strong><p>Vault terenkripsi akan dibuat pada tahap keamanan.</p></div></div>
+            <p class="muted-note">Belum ada password yang disimpan.</p>
+          </section>
+
+          <section class="screen" data-screen="categories">
+            <div class="screen-heading"><button class="text-button" data-go="home">← Home</button><span>YOUR COLLECTION</span></div>
+            <h2>Categories</h2>
+            <p class="helper">Kelompokkan notes dan passwords dengan caramu.</p>
+            <div class="category-list">
+              <div class="category-item"><i>✿</i><span>Personal</span><small>0 items</small></div>
+              <div class="category-item"><i>♡</i><span>Work</span><small>0 items</small></div>
+              <div class="category-item"><i>✧</i><span>Ideas</span><small>0 items</small></div>
+              <div class="category-item"><i>⌂</i><span>Others</span><small>0 items</small></div>
+            </div>
+            <p class="muted-note">Kategori contoh — pengelolaan kategori dibuat pada tahap berikutnya.</p>
+          </section>
+
+          <section class="screen" data-screen="export">
+            <div class="screen-heading"><button class="text-button" data-go="home">← Home</button><span>KEEP A COPY</span></div>
+            <h2>Import / Export</h2>
+            <p class="helper">Bawa catatanmu, ke mana pun kamu pergi.</p>
+            <div class="placeholder-card">
+              <strong>Export notes to .txt</strong>
+              <p>Pilih satu, beberapa, atau semua catatan untuk diekspor.</p>
+            </div>
+            <div class="placeholder-card">
+              <strong>Import a .txt file</strong>
+              <p>Masukkan kembali file TXT sebagai catatan baru.</p>
+            </div>
+            <p class="muted-note">Fitur import dan export akan diaktifkan setelah My Notes selesai.</p>
+          </section>
+        </div>
+
+        <footer class="paper-footer">
+          <span>RUANG KECIL</span>
+          <div class="page-controls">
+            <button id="prevPage" aria-label="Halaman sebelumnya" disabled>↑</button>
+            <button id="nextPage" aria-label="Halaman berikutnya">↓</button>
+          </div>
+          <span class="footer-flower">❀</span>
+        </footer>
+      </div>
+      <div class="flip-sheet" id="flipSheet" aria-hidden="true"></div>
+    </section>
+    <p class="outside-caption">a soft place to keep your little things</p>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
